@@ -1,0 +1,21 @@
+name: Coleta de dados
+on:
+  workflow_dispatch:
+  push:
+    paths: [coletor.py, .github/workflows/coleta.yml]
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 coletor.py
+      - name: Guardar os dados
+        run: |
+          git config user.name "robo-coletor"
+          git config user.email "actions@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet || git commit -m "Atualiza dados"
+          git push
