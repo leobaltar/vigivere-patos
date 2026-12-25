@@ -1,0 +1,382 @@
+{
+ "parlamentares": {
+  "total": 177,
+  "amostra": [
+   {
+    "id": 73,
+    "nome_completo": "Abílio Gomes Ferreira",
+    "nome_parlamentar": "Abílio Gomes Ferreira",
+    "ativo": true,
+    "fotografia": null
+   },
+   {
+    "id": 74,
+    "nome_completo": "Abílio José da Costa",
+    "nome_parlamentar": "Abílio José da Costa",
+    "ativo": true,
+    "fotografia": null
+   }
+  ]
+ },
+ "legislaturas": {
+  "total": 20,
+  "amostra": [
+   {
+    "id": 28,
+    "__str__": "28ª (2025 - 2028) (Atual)",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/28",
+    "metadata": {},
+    "numero": 28,
+    "data_inicio": "2025-01-01",
+    "data_fim": "2028-12-31",
+    "data_eleicao": "2024-10-06",
+    "observacao": ""
+   },
+   {
+    "id": 27,
+    "__str__": "27ª (2021 - 2024) ",
+    "link_detail_backend": "/sistema/parlamentar/legislatura/27",
+    "metadata": {},
+    "numero": 27,
+    "data_inicio": "2021-01-01",
+    "data_fim": "2024-12-31",
+    "data_eleicao": "2020-11-15",
+    "observacao": ""
+   }
+  ]
+ },
+ "mandatos": {
+  "total": 328,
+  "amostra": [
+   {
+    "id": 74,
+    "__str__": "Abílio Gomes Ferreira 19ª (1989 - 1992) ",
+    "link_detail_backend": "/parlamentar/mandato/74",
+    "metadata": {},
+    "tipo_causa_fim_mandato": 0,
+    "data_inicio_mandato": "1989-02-01",
+    "data_fim_mandato": "1992-12-31",
+    "votos_recebidos": 0,
+    "data_expedicao_diploma": "1989-01-01",
+    "titular": true,
+    "observacao": "",
+    "parlamentar": 73,
+    "tipo_afastamento": null,
+    "legislatura": 19,
+    "coligacao": null
+   },
+   {
+    "id": 75,
+    "__str__": "Abílio José da Costa 19ª (1989 - 1992) ",
+    "link_detail_backend": "/parlamentar/mandato/75",
+    "metadata": {},
+    "tipo_causa_fim_mandato": 0,
+    "data_inicio_mandato": "1989-02-01",
+    "data_fim_mandato": "1992-12-31",
+    "votos_recebidos": 0,
+    "data_expedicao_diploma": "1989-01-01",
+    "titular": true,
+    "observacao": "",
+    "parlamentar": 74,
+    "tipo_afastamento": null,
+    "legislatura": 19,
+    "coligacao": null
+   }
+  ]
+ },
+ "autores": {
+  "total": 268,
+  "amostra": [
+   {
+    "id": 17,
+    "__str__": "Abílio Gomes Ferreira",
+    "link_detail_backend": "/sistema/autor/17",
+    "metadata": {},
+    "autor_related": {
+     "value": 73,
+     "text": "Abílio Gomes Ferreira"
+    },
+    "object_id": 73,
+    "nome": "Abílio Gomes Ferreira",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 26,
+    "operadores": [
+     15
+    ]
+   },
+   {
+    "id": 18,
+    "__str__": "Abílio José da Costa",
+    "link_detail_backend": "/sistema/autor/18",
+    "metadata": {},
+    "autor_related": {
+     "value": 74,
+     "text": "Abílio José da Costa"
+    },
+    "object_id": 74,
+    "nome": "Abílio José da Costa",
+    "cargo": "",
+    "tipo": 1,
+    "content_type": 26,
+    "operadores": [
+     16
+    ]
+   }
+  ]
+ },
+ "tipos": {
+  "total": 21,
+  "amostra": [
+   {
+    "id": 8,
+    "__str__": "Indicação",
+    "link_detail_backend": "/sistema/materia/tipo/8",
+    "metadata": {},
+    "sigla": "IND",
+    "descricao": "Indicação",
+    "num_automatica": false,
+    "quorum_minimo_votacao": 1,
+    "sequencia_numeracao": "",
+    "sequencia_regimental": 1
+   },
+   {
+    "id": 4,
+    "__str__": "Mensagem",
+    "link_detail_backend": "/sistema/materia/tipo/4",
+    "metadata": {},
+    "sigla": "MSG",
+    "descricao": "Mensagem",
+    "num_automatica": false,
+    "quorum_minimo_votacao": 1,
+    "sequencia_numeracao": "",
+    "sequencia_regimental": 2
+   }
+  ]
+ },
+ "materias": {
+  "total": 2618,
+  "amostra": [
+   {
+    "id": 29909,
+    "__str__": "Indicação nº 1 de 2025",
+    "link_detail_backend": "/materia/29909",
+    "metadata": {},
+    "numero": 1,
+    "ano": 2025,
+    "numero_protocolo": null,
+    "data_apresentacao": "2025-01-06",
+    "tipo_apresentacao": "E",
+    "data_publicacao": null,
+    "numero_origem_externa": "",
+    "ano_origem_externa": null,
+    "data_origem_externa": null,
+    "apelido": "",
+    "dias_prazo": null,
+    "data_fim_prazo": null,
+    "em_tramitacao": false,
+    "polemica": false,
+    "objeto": "",
+    "complementar": false,
+    "ementa": "Ao Prefeito Municipal, indicando a reabertura do matadouro municipal.",
+    "indexacao": "matadouro",
+    "observacao": "",
+    "resultado": "",
+    "texto_original": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/materialegislativa/2025/29909/ind_001_retirada.pdf",
+    "data_ultima_atualizacao": "2025-06-24T12:39:53.901405-03:00",
+    "ultima_edicao": "2025-06-24T12:39:53.763917-03:00",
+    "tipo": 8,
+    "regime_tramitacao": 3,
+    "tipo_origem_externa": null,
+    "local_origem_externa": null,
+    "anexadas": [],
+    "autores": [
+     218
+    ]
+   },
+   {
+    "id": 29910,
+    "__str__": "Indicação nº 2 de 2025",
+    "link_detail_backend": "/materia/29910",
+    "metadata": {},
+    "numero": 2,
+    "ano": 2025,
+    "numero_protocolo": null,
+    "data_apresentacao": "2025-01-06",
+    "tipo_apresentacao": "E",
+    "data_publicacao": null,
+    "numero_origem_externa": "",
+    "ano_origem_externa": null,
+    "data_origem_externa": null,
+    "apelido": "",
+    "dias_prazo": null,
+    "data_fim_prazo": null,
+    "em_tramitacao": false,
+    "polemica": false,
+    "objeto": "",
+    "complementar": false,
+    "ementa": "Ao Prefeito Municipal, indicando a instalação de travessia elevada e respectiva pintura da faixa de pedestres na Rua Gabriel Pereira nº 595, Bairro Nossa Senhora das Graças, em frente ao Deville Lanches.",
+    "indexacao": "travessia elevada.\r\nCEP:  38701-260",
+    "observacao": "",
+    "resultado": "",
+    "texto_original": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/materialegislativa/2025/29910/ind_002.pdf",
+    "data_ultima_atualizacao": "2025-06-24T12:41:37.003287-03:00",
+    "ultima_edicao": "2025-06-24T12:41:36.879292-03:00",
+    "tipo": 8,
+    "regime_tramitacao": 3,
+    "tipo_origem_externa": null,
+    "local_origem_externa": null,
+    "anexadas": [],
+    "autores": [
+     218
+    ]
+   }
+  ]
+ },
+ "sessoes": {
+  "total": 56,
+  "amostra": [
+   {
+    "id": 369,
+    "__str__": "1ª Ordinária da 1ª Sessão Legislativa da 28ª Legislatura",
+    "link_detail_backend": "/sessao/369",
+    "metadata": {},
+    "cod_andamento_sessao": null,
+    "painel_aberto": false,
+    "data_inicio": "2025-02-06",
+    "hora_inicio": "14:00",
+    "hora_fim": "16:55",
+    "numero": 1,
+    "data_fim": "2025-02-06",
+    "url_audio": "",
+    "url_video": "https://www.youtube.com/watch?v=1GNQUvp643w",
+    "upload_pauta": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/sessaoplenaria/369/pauta/pauta_reuniao_ordinaria_6_02_rev.pdf",
+    "upload_ata": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/sessaoplenaria/369/ata/ata_da_1a_reuniao_ordinaria_do_2o_periodo_6_2_2025.pdf",
+    "upload_anexo": null,
+    "iniciada": true,
+    "finalizada": true,
+    "interativa": false,
+    "tema_solene": "",
+    "data_ultima_atualizacao": "2025-02-21T10:20:38.190224-03:00",
+    "publicar_pauta": false,
+    "tipo": 1,
+    "sessao_legislativa": 77,
+    "legislatura": 28,
+    "correspondencias": []
+   },
+   {
+    "id": 370,
+    "__str__": "2ª Ordinária da 1ª Sessão Legislativa da 28ª Legislatura",
+    "link_detail_backend": "/sessao/370",
+    "metadata": {},
+    "cod_andamento_sessao": null,
+    "painel_aberto": true,
+    "data_inicio": "2025-02-20",
+    "hora_inicio": "14:00",
+    "hora_fim": "17:15",
+    "numero": 2,
+    "data_fim": "2025-02-20",
+    "url_audio": "",
+    "url_video": "https://www.youtube.com/watch?v=VnjADfWuZz0",
+    "upload_pauta": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/sessaoplenaria/370/pauta/pauta_reuniao_ordinaria__20_02_rev.pdf",
+    "upload_ata": "http://sapl.patosdeminas.mg.leg.br/media/sapl/public/sessaoplenaria/370/ata/ata_da_2a_reuniao_ordinaria_do_2o_periodo_20_2_2025.pdf",
+    "upload_anexo": null,
+    "iniciada": true,
+    "finalizada": false,
+    "interativa": false,
+    "tema_solene": "",
+    "data_ultima_atualizacao": "2025-03-14T08:32:28.323625-03:00",
+    "publicar_pauta": false,
+    "tipo": 1,
+    "sessao_legislativa": 77,
+    "legislatura": 28,
+    "correspondencias": []
+   }
+  ]
+ },
+ "autorias": {
+  "total": 2373,
+  "amostra": [
+   {
+    "id": 34864,
+    "__str__": "Autoria: Antônio Jorge de Oliveira Cury - Toninho Cury - Indicação nº 543 de 2025",
+    "link_detail_backend": "/materia/autoria/34864",
+    "metadata": {},
+    "primeiro_autor": true,
+    "autor": 260,
+    "materia": 31197
+   },
+   {
+    "id": 34865,
+    "__str__": "Autoria: Antônio Jorge de Oliveira Cury - Toninho Cury - Indicação nº 544 de 2025",
+    "link_detail_backend": "/materia/autoria/34865",
+    "metadata": {},
+    "primeiro_autor": true,
+    "autor": 260,
+    "materia": 31198
+   }
+  ]
+ },
+ "presencas": {
+  "total": 842,
+  "amostra": [
+   {
+    "id": 8361,
+    "__str__": "SessaoPlenariaPresenca object (8361)",
+    "link_detail_backend": "",
+    "metadata": {},
+    "data_sessao": null,
+    "sessao_plenaria": 424,
+    "parlamentar": 226
+   },
+   {
+    "id": 8321,
+    "__str__": "SessaoPlenariaPresenca object (8321)",
+    "link_detail_backend": "",
+    "metadata": {},
+    "data_sessao": null,
+    "sessao_plenaria": 422,
+    "parlamentar": 226
+   }
+  ]
+ },
+ "registros_votacao": {
+  "total": 1183,
+  "amostra": [
+   {
+    "id": 4227,
+    "__str__": "Expediente: Ordem do Dia/Expediente: 21 - Projeto de Decreto Legislativo nº 1552 de 2025 em 2ª Ordinária da 1ª Sessão Legislativa da 28ª Legislatura - Votação: Aprovado em Turno Único",
+    "link_detail_backend": "",
+    "metadata": {},
+    "numero_votos_sim": 15,
+    "numero_votos_nao": 0,
+    "numero_abstencoes": 0,
+    "observacao": "Projeto de Decreto aprovado por 15 votos. Ausente o vereador Wilian de Campos.\r\n",
+    "data_hora": "2025-02-21T10:46:05.531899-03:00",
+    "tipo_resultado_votacao": 18,
+    "materia": 29958,
+    "ordem": null,
+    "expediente": 4087
+   },
+   {
+    "id": 4228,
+    "__str__": "Expediente: Ordem do Dia/Expediente: 36 - Projeto de Decreto Legislativo nº 1567 de 2025 em 2ª Ordinária da 1ª Sessão Legislativa da 28ª Legislatura - Votação: Aprovado em Turno Único",
+    "link_detail_backend": "",
+    "metadata": {},
+    "numero_votos_sim": 15,
+    "numero_votos_nao": 0,
+    "numero_abstencoes": 0,
+    "observacao": "Projeto de Decreto aprovado por 15 votos. Ausente o vereador Wilian de Campos.\r\n",
+    "data_hora": "2025-02-21T10:46:28.569136-03:00",
+    "tipo_resultado_votacao": 18,
+    "materia": 30014,
+    "ordem": null,
+    "expediente": 4103
+   }
+  ]
+ },
+ "votos": {
+  "total": 0,
+  "amostra": []
+ }
+}
