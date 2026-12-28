@@ -34,7 +34,7 @@ body:has(#pop[open]){overflow:hidden}#recentes .rc{font-size:13px;padding:8px 12
 <h2>Homenagem ou trabalho?</h2><div id="hom"></div>
 <div id="sug"><h2>O que a sua rua precisa?</h2><p>Conte o que falta. A ideia é comparar o que os moradores relatam com o que os vereadores pedem.</p>
 <input id="sb" placeholder="Bairro"><input id="sr" placeholder="Rua"><select id="st"></select><textarea id="sd" rows="3" maxlength="300" placeholder="Descreva o problema. Não escreva nomes, telefones ou outros dados pessoais."></textarea>
-<button id="se">Enviar</button> <small id="sm"></small><div id="comp"></div></div>
+<p style="font-size:12px;color:#5c6370">Seu relato é guardado em planilha privada para análise. Para pedir a exclusão, escreva para leobaltarpl@gmail.com.</p><button id="se">Enviar</button> <small id="sm"></small><div id="comp"></div></div>
 <h2>Os 17 vereadores</h2><p><small>Presença conforme a chamada inicial das atas. Propostas incluem coautorias.</small></p>
 <div class="fl"><label>Buscar por nome<input id="fn" placeholder="Ex.: Beth"></label><label>Partido<select id="fp"><option value="">Todos</option></select></label><label>Ordenar por<select id="fo"><option value="n">Nome (A–Z)</option><option value="p">Mais propostas</option><option value="s">Maior presença</option></select></label></div><p><small id="cont"></small></p><div id="v"></div>
 <h2>Pedidos que se repetem</h2><p><small>Agrupamento automático de indicações pela mesma rua e assunto (3 ou mais). Pode haver erros e trechos diferentes da rua. Pedido repetido não prova que a Prefeitura ignorou.</small></p><div id="rep"></div>
@@ -104,7 +104,7 @@ $("painel").innerHTML=`<div class="c"><h3>Quem mais propôs</h3>${rank.map(x=>li
 <div class="c"><h3>Bairros mais citados</h3>${bairros.slice(0,5).map((x,i)=>linha(`<i class="av">${i+1}</i>`,x)).join("")}<small>Nos pedidos que escrevem “bairro”.</small></div>`;
 const TG=["Pedido","Cobrança","Homenagem","Proposta de lei","Outros"];
 $("recentes").innerHTML=rec.slice(0,5).map(m=>`<div class="c rc" style="border-left-color:${CR[m[1]]}"><span class="tag" style="background:${CR[m[1]]}">${TG[m[1]]}</span><small>${br(m[3])} · ${esc(m[2])}</small><p>${esc(m[4])}</p>${m[5].slice(0,3).map(i=>`${av(i,N[i])}<small>${esc(N[i])}${PA[i]?" ("+PA[i]+")":""}</small> `).join("")}${m[5].length>3?`<small>+${m[5].length-3}</small>`:""}<br><a href="https://sapl.patosdeminas.mg.leg.br/materia/${m[0]}" target="_blank" rel="noopener">Abrir na Câmara ↗</a></div>`).join("");
-const ENVIO="";
+const ENVIO="https://script.google.com/macros/s/AKfycbw8c0I4FESNnX1F9H18rAH4esso3HRuXs6BfuUpPemUmJUd8qUbtxHZDn_6UynhHLdAaA/exec";
 const TS={"Asfalto e buracos":/tapa.?buraco|recapea|asfalt|pavimenta/,"Trânsito":/quebra.?mola|redutor|lombada|travessia|sinaliza|faixa de pedestre|transito|semaforo/,"Iluminação":/iluminacao|lampada|poste/,"Água e esgoto":/esgoto|bueiro|drenagem|boca de lobo|agua/,"Limpeza e poda":/limpeza|capina|entulho|poda|lixo/,"Praças e lazer":/praca|quadra|academia|parquinho|lazer/};
 $("st").innerHTML=[...Object.keys(TS),"Saúde","Educação","Segurança","Transporte","Outro"].map(t=>`<option>${t}</option>`).join("");
 if(!ENVIO){$("se").disabled=true;$("sm").textContent="Envio ainda não ativado."}
